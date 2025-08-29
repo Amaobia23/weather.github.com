@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div>
+        <!-- header -->
+        <div class="header">
+
+            <!-- left navigation icon -->
+            <div class="nav-left">
+                <button class="nav_btn">
+                    <i class="fa fa-foursquare"></i>
+                </button>
+                <button class="nav_btn">
+                    <i class="fa fa-bell"></i>
+                </button>
+            </div>
+
+            <!-- center search bar -->
+            <div class="nav-center">
+                <input type="search">
+            </div>
+
+            <!-- right navigation icons -->
+            <div class="nav-right" style="display:flex; flex-direction:row; justify-content:space-evenly; width:100px;">
+                <span style="display:flex; flex-direction:row;">
+                </span>
+            </div>
+
+        </div>
+
+        <div>
+            <p style="color:gray;">Today</p>
+            <p style="color:gray;;">Tomorrow</p>
+            <p style="color:gainsboro;">Next 7 days</p>
+
+            <span>
+            </span>
+        </div>
+
+        <div>
+            <div
+               id="forcast"
+                style="background-color: rgb(172, 255, 245); display:flex; flex-direction:column; width:150px; border-radius:10px;">
+                <span
+                    style=" display:flex; justify-content:center;  align-items:center; flex-direction:row; justify-content:space-between; border-radius:10px; background-color:rgb(140, 218, 209); width:100%">
+                    <p>Monday</p>&nbsp; &nbsp;
+                    <p>11:42pm</p>
+                </span>
+
+                <span style="display:flex; flex-direction:row; justify-content:space-between;">
+                    <h1>16°</h1>
+                    <img src="sunny-removebg-preview.png" style="width:50%">
+                </span>
+            </div>
+
+            <div style="background-color:rgb(66, 66, 66);  display:flex; flex-direction:column; width:60px; border-radius:10px;"
+                class="day">
+                <span
+                    style=" display:flex; justify-content:center;  align-items:center; flex-direction:row; justify-content:space-between; border-radius:10px; width:100%">
+                    <p style="font-size:20px">Tue</p>&nbsp; &nbsp;
+                </span>
+
+                <span style="display:flex; flex-direction:column; justify-content:space-between;">
+                    <h1>16°</h1>
+                    <img src="sunny-removebg-preview.png" style="width:50%">
+                </span>
+            </div>
+
+            <div style="background-color:rgb(66, 66, 66);  display:flex; flex-direction:column; width:60px; border-radius:10px;"
+                class="day">
+                <span
+                    style=" display:flex; justify-content:center;  align-items:center; flex-direction:row; justify-content:space-between; border-radius:10px; width:100%">
+                    <p style="font-size:20px">Wed</p>&nbsp; &nbsp;
+                </span>
+
+                <span style="display:flex; flex-direction:column; justify-content:space-between;">
+                    <h1>16°</h1>
+                    <img src="sunny-removebg-preview.png" style="width:50%">
+                </span>
+            </div>
+
+            <div style="background-color:rgb(66, 66, 66);  display:flex; flex-direction:column; width:60px; border-radius:10px;"
+                class="day">
+                <span
+                    style=" display:flex; justify-content:center;  align-items:center; flex-direction:row; justify-content:space-between; border-radius:10px; width:100%">
+                    <p style="font-size:20px">Thurs</p>&nbsp; &nbsp;
+                </span>
+
+                <span style="display:flex; flex-direction:column; justify-content:space-between;">
+                    <h1>16°</h1>
+                    <img src="sunny-removebg-preview.png" style="width:50%">
+                </span>
+            </div>
+
+            <div style="background-color:rgb(66, 66, 66);  display:flex; flex-direction:column; width:60px; border-radius:10px;"
+                class="day">
+                <span
+                    style=" display:flex; justify-content:center;  align-items:center; flex-direction:row; justify-content:space-between; border-radius:10px; width:100%">
+                    <p style="font-size:20px">Fri</p>&nbsp; &nbsp;
+                </span>
+
+                <span style="display:flex; flex-direction:column; justify-content:space-between;">
+                    <h1>16°</h1>
+                    <img src="sunny-removebg-preview.png" style="width:50%">
+                </span>
+            </div>
+
+            <div style="background-color:rgb(66, 66, 66);  display:flex; flex-direction:column; width:60px; border-radius:10px;"
+                class="day">
+                <span
+                    style=" display:flex; justify-content:center;  align-items:center; flex-direction:row; justify-content:space-between; border-radius:10px; width:100%">
+                    <p style="font-size:20px">Sat</p>&nbsp; &nbsp;
+                </span>
+
+                <span style="display:flex; flex-direction:column; justify-content:space-between;">
+                    <h1>16°</h1>
+                    <img src="sunny-removebg-preview.png" style="width:50%">
+                </span>
+            </div>
+
+            <div style="background-color:rgb(66, 66, 66);  display:flex; flex-direction:column; width:60px; border-radius:10px;"
+                class="day">
+                <span
+                    style=" display:flex; justify-content:center;  align-items:center; flex-direction:row; justify-content:space-between; border-radius:10px; width:100%">
+                    <p style="font-size:20px;">Sun</p>&nbsp; &nbsp;
+                </span>
+
+                <span style="display:flex; flex-direction:column; justify-content:space-between;">
+                    <h1>16°</h1>
+                    <img src="sunny-removebg-preview.png" style="width:50%">
+                </span>
+            </div>
+            </span>
+        </div>
+        <br>
+        <p style="color:white">Global map</p>
+        <div style="display:flex; flex-direction:row;">
+        <img style="border-radius:10px; width:75%" src="https://tse3.mm.bing.net/th/id/OIP.IhSBJYLwr3LPLO7V2VY39gHaEi?rs=1&pid=ImgDetMain&o=7&rm=3">
+        <div style="display:flex; flex-direction:column; justify-content:space-evenly; align-items:center;">
+            <div style="color:white; border-radius:10px; padding:25px; background-color:rgb(66, 66, 66); margin:25px;">
+            <span>
+                <h5 style="color:gray">US</h5>
+                <p>California</p>
+                <h5>Mostly Sunny</h5>
+            </span>
+            &nbsp;&nbsp;&nbsp;&nbsp;
+            <span>
+                <h1>29°</h1>
+            </span>
+            </div>
+            <div style="color:white; border-radius:10px; padding:25px; background-color:rgb(66, 66, 66); margin:25px;">
+            <span>
+                <h5 style="color:gray">US</h5>
+                <p>California</p>
+                <h5>Mostly Sunny</h5>
+            </span>
+            &nbsp;&nbsp;&nbsp;&nbsp;
+            <span>
+                <h1>29°</h1>
+            </span>
+            </div>
+            <div style="color:white; border-radius:10px; padding:25px; background-color:rgb(66, 66, 66); margin:25px;">
+            <span>
+                <h5 style="color:gray">US</h5>
+                <p>California</p>
+                <h5>Mostly Sunny</h5>
+            </span>
+            &nbsp;&nbsp;&nbsp;&nbsp;
+            <span>
+                <h1>29°</h1>
+            </span>
+            </div>
+        </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
