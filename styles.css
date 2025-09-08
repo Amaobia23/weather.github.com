@@ -1,64 +1,356 @@
-body{
-    background-color:rgb(40, 40, 40);
-    font-family:Arial, Helvetica, sans-serif;
-    margin:40px
+:root {
+    --grey: rgb(33, 33, 33);
+    --bg: rgb(16, 16, 20);
+    --panel: #171a21;
+    --panel-2: #1e232d;
+    --text: #e6eaf2;
+    --muted: #9aa3b2;
+    --accent: #5aa9ff;
+    --good: #60d394;
+    --warn: #ffd166;
+    --bad: #ef476f;
+    --card: #202635;
+    --radius: 16px;
+    --shadow: 0 8px 24px rgba(0, 0, 0, .35);
 }
 
-body > div {
-    background-color:rgba(0, 0, 0, 0.855);
-    border-radius:7px;
-    padding:20px;
-    margin:20px;
+* {
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
 }
 
-div > div {
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
-    flex-direction:row;
+body {
+    background-color: var(--bg);
+    font-family: Arial, Helvetica, sans-serif;
+    width: 100%;
 }
 
-.day{
-    color:white;
-    text-align:center;
+.cont {
+    max-width: 96%;
+    margin: 20px auto;
 }
 
-.day > span{
-    text-align:center;
-}
-
-.day > div{
-    text-align:center;
-}
+/* header styling */
 
 .header {
     display: flex;
-    align-items: center;
+    position: sticky;
+    top: 0;
+    margin-bottom: 40px;
+    background-color: var(--bg);
     height: 100px;
-    justify-content: space-between;
+    z-index: 9999;
 }
 
 .nav-left {
+    flex: 0.2;
     display: flex;
-    gap: 20px;
-}
-
-.nav-center {
-    background-color: red;
-    width: 100%;
-}
-
-.nav-center > input {
-    padding: 10px 3px 10px 3px;
-    border-radius: 10px;
-    width: 100%;
+    gap: 10px;
+    align-items: center;
 }
 
 .nav_btn {
-    width: 30px;
-    height: 30px;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--grey);
+    color: white;
+    border-radius: 50px;
+    cursor: pointer;
+    border: none;
+}
+
+.nav-center {
+    flex: 0.7;
     display: flex;
     align-items: center;
-    justify-content: center;
+    gap: 50px;
+    /* flex-wrap: nowrap; */
+}
+
+.nav-center>.location {
+    color: white;
+    text-wrap: nowrap;
+}
+
+#cityTitle {
+    max-width: 30px;
+    text-wrap: nowrap;
+}
+
+.search {
+    background-color: var(--grey);
+    width: 100%;
+    padding: 15px 20px;
+    border-radius: 50px;
+    display: flex;
+    align-items: center;
+    color: white;
+}
+
+.search input {
+    background-color: transparent;
+    border: 0px;
+    outline: none;
+    margin-left: 10px;
+    color: white;
+    width: 100%;
+}
+
+.nav-right {
+    flex: 0.2;
+    display: flex;
+    justify-content: flex-end;
+    align-self: center;
+    gap: 10px;
+}
+
+.red {
+    background-color: red;
+}
+
+.flex {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.two-col {
+    display: grid;
+    grid-template-columns: 7fr 3fr;
+    gap: 24px;
+}
+
+.two-col_left_header {
+    display: flex;
+}
+
+.grey {
+    color: #c2bfbf8c;
+    font-size: 14px;
+}
+
+.active {
+    color: white;
+    font-size: 14px;
+}
+
+.card_cont {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    /* fallback if JS doesn't run */
+    height: 300px;
+    gap: 10px;
+    justify-items: stretch;
+    align-items: stretch;
+    margin-top: 20px;
+}
+
+.card_cont>* {
+    width: 100%;
+    height: 300px;
+    background-color: red;
+    border-radius: 30px;
+}
+
+.card-0 {
+    background-color: #bbd8ec;
+}
+
+.top {
+    background-color: #adcade;
+    border-top-right-radius: 30px;
+    border-top-left-radius: 30px;
+    display: flex;
+    height: 50px;
+    padding: 10px 20px 10px 20px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.top>* {
+    font-weight: 900;
+    font-family: cursive;
+}
+
+.center {
+    display: flex;
+    padding: 0px 20px 0px 20px;
+    align-items: center;
+    transform: translateY(-15%);
+    height: 100%;
+    justify-content: space-between;
+}
+
+.deg {
+    font-size: 80px;
+    font-family: cursive;
+}
+
+.forcast {
+    transform: scale(3) translateX(-20%);
+}
+
+
+.day {
+    border-bottom: 1px solid grey;
+    padding-bottom: 20px;
+}
+
+.deg1 {
+    font-size: 40px;
+    font-family: cursive;
+}
+
+.card-1,
+.card-2,
+.card-3,
+.card-4,
+.card-5,
+.card-6 {
+    background-color: #1b1a1d;
+    padding: 30px 10px 30px 10px;
+    text-align: center;
+    color: white;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.card-3 {
+    background-color: #1b1a1d;
+}
+
+.card-4 {
+    background-color: #1b1a1d;
+}
+
+.card-5 {
+    background-color: #1b1a1d;
+}
+
+.card-6 {
+    background-color: #1b1a1d;
+}
+
+.map {
+    color: white;
+    margin-top: 40px;
+}
+
+.globe {
+    width: 100%;
+    height: 400px;
+    background-color: var(--grey);
+    border-radius: 30px;
+    margin-top: 20px;
+}
+
+.panel {
+    margin-top: 35px;
+    background: var(--panel);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    max-height: 300px;
+    overflow-y: auto;
+    position: relative;
+
+    /* Hide scrollbar for WebKit browsers (Chrome, Safari) */
+    scrollbar-width: none;
+    /* Firefox */
+    -ms-overflow-style: none;
+    /* IE and Edge */
+}
+
+.panel::-webkit-scrollbar {
+    display: none;
+    /* Chrome, Safari, Opera */
+}
+
+.rain {
+    padding: 16px;
+}
+
+.bars {
+    display: grid;
+    grid-template-columns: repeat(8, 1fr);
+    gap: 10px;
+    align-items: end;
+    height: 220px;
+}
+
+.bar {
+    background: linear-gradient(180deg, rgba(90, 169, 255, .9), rgba(90, 169, 255, .2));
+    border-radius: 8px;
+    width: 100%;
+}
+
+.bar small {
+    display: block;
+    text-align: center;
+    margin-top: 8px;
+    color: var(--muted);
+}
+
+.bar_t {
+    color: white;
+    display: inline-block;
+    text-wrap: nowrap;
+    margin-top: 10px;
+}
+
+/* Spinner overlay */
+.spinner {
+    position: fixed;
+    inset: 0;
+    display: grid;
+    place-items: center;
+    background: rgba(0, 0, 0, .35);
+    backdrop-filter: blur(2px);
+    visibility: hidden;
+    opacity: 0;
+    transition: .2s ease;
+}
+
+.spinner.active {
+    visibility: visible;
+    opacity: 1;
+}
+
+.loader {
+    width: 52px;
+    height: 52px;
     border-radius: 50%;
+    border: 6px solid #2a3242;
+    border-top-color: var(--accent);
+    animation: spin 1s linear infinite;
+}
+
+.globe {
+    width: 100%;
+    aspect-ratio: 2 / 1;
+    background: url('https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Equirectangular_projection_SW.jpg/800px-Equirectangular_projection_SW.jpg') center/cover no-repeat;
+    border-radius: var(--radius);
+    position: relative;
+    overflow: hidden;
+}
+
+.globe .pin {
+    position: absolute;
+    width: 12px;
+    height: 12px;
+    background: #ffd166;
+    border-radius: 50%;
+    box-shadow: 0 0 12px #ffd166;
+    transform: translate(-50%, -50%);
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
 }
