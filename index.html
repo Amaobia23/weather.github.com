@@ -5,14 +5,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
-        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
         crossorigin="anonymous" referrerpolicy="no-referrer" />
     <link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
-    <div>
+    <div class="cont">
         <!-- header -->
         <div class="header">
 
@@ -28,161 +28,145 @@
 
             <!-- center search bar -->
             <div class="nav-center">
-                <input type="search">
+                <div class="location">
+                    <i class="fa fa-map-marker" aria-hidden="true"></i>
+                    <span id="cityTitle">
+                        <span>
+                            Seattle,
+                        </span>
+                        Australia
+                    </span>
+                </div>
+                <div class="search">
+                    <i class="fa fa-search fa-white"></i>
+                    <input id="searchInput" type="search" placeholder="Search city">
+                </div>
             </div>
 
             <!-- right navigation icons -->
-            <div class="nav-right" style="display:flex; flex-direction:row; justify-content:space-evenly; width:100px;">
-                <span style="display:flex; flex-direction:row;">
-                </span>
+            <div class="nav-right">
+                <button class="nav_btn">
+                    <i class="fa fa-foursquare"></i>
+                </button>
+                <button class="nav_btn">
+                    <i class="fa fa-moon"></i>
+                </button>
+                <button class="nav_btn">
+                    <i class="fa fa-bell"></i>
+                </button>
             </div>
 
         </div>
 
-        <div>
-            <p style="color:gray;">Today</p>
-            <p style="color:gray;;">Tomorrow</p>
-            <p style="color:gainsboro;">Next 7 days</p>
+        <div class="two-col">
+            <div class="two-col_left">
+                <div class="two-col_left_header flex">
+                    <div class="flex">
+                        <div class="grey">Today</div>
+                        <div class="grey">Tomorrow</div>
+                        <div class="grey active">Next 7 days</div>
+                    </div>
+                    <div>
 
-            <span>
-            </span>
-        </div>
+                    </div>
+                </div>
 
-        <div>
-            <div
-               id="forcast"
-                style="background-color: rgb(172, 255, 245); display:flex; flex-direction:column; width:150px; border-radius:10px;">
-                <span
-                    style=" display:flex; justify-content:center;  align-items:center; flex-direction:row; justify-content:space-between; border-radius:10px; background-color:rgb(140, 218, 209); width:100%">
-                    <p>Monday</p>&nbsp; &nbsp;
-                    <p>11:42pm</p>
-                </span>
+                <div class="card_cont">
+                    <div class="card-0">
+                        <div class="top">
+                            <div>Monday</div>
+                            <div>11:42 PM</div>
+                        </div>
+                        <div class="center">
+                            <div class="deg">16°</div>
+                            <div class="forcast">
+                                <img width="48" height="48" src="https://img.icons8.com/emoji/48/sun-emoji.png"
+                                    alt="sun-emoji" />
+                            </div>
+                        </div>
+                        <div></div>
+                    </div>
+                    <div class="card-1">
+                        <div class="day">Tue</div>
+                        <div>
+                            <img width="48" height="48" src="https://img.icons8.com/emoji/48/sun-behind-small-cloud.png"
+                                alt="sun-behind-small-cloud" />
+                        </div>
+                        <div class="deg1">10°</div>
+                    </div>
+                    <div class="card-2">
+                        <div class="day">Wed</div>
+                        <div>
+                            <img width="48" height="48" src="https://img.icons8.com/emoji/48/cloud-with-rain-emoji.png"
+                                alt="cloud-with-rain-emoji" />
+                        </div>
+                        <div class="deg1">15°</div>
+                    </div>
+                    <div class="card-3">
+                        <div class="day">Thu</div>
+                        <div>
+                            <img width="48" height="48" src="https://img.icons8.com/emoji/48/sun-behind-large-cloud.png"
+                                alt="sun-behind-large-cloud" />
+                        </div>
+                        <div class="deg1">11°</div>
+                    </div>
+                    <div class="card-4">
+                        <div class="day">Fri</div>
+                        <div>
+                            <img width="48" height="48"
+                                src="https://img.icons8.com/emoji/48/cloud-with-lightning-and-rain.png"
+                                alt="cloud-with-lightning-and-rain" />
+                        </div>
+                        <div class="deg1">18°</div>
+                    </div>
+                    <div class="card-5">
+                        <div class="day">Sat</div>
+                        <div>
+                            <img width="48" height="48" src="https://img.icons8.com/emoji/48/sun-behind-large-cloud.png"
+                                alt="sun-behind-large-cloud" />
+                        </div>
+                        <div class="deg1">10°</div>
+                    </div>
+                    <div class="card-6">
+                        <div class="day">Sun</div>
+                        <div>
+                            <img width="48" height="48"
+                                src="https://img.icons8.com/emoji/48/cloud-with-lightning-and-rain.png"
+                                alt="cloud-with-lightning-and-rain" />
+                        </div>
+                        <div class="deg1">22°</div>
+                    </div>
+                </div>
 
-                <span style="display:flex; flex-direction:row; justify-content:space-between;">
-                    <h1>16°</h1>
-                    <img src="sunny-removebg-preview.png" style="width:50%">
-                </span>
             </div>
-
-            <div style="background-color:rgb(66, 66, 66);  display:flex; flex-direction:column; width:60px; border-radius:10px;"
-                class="day">
-                <span
-                    style=" display:flex; justify-content:center;  align-items:center; flex-direction:row; justify-content:space-between; border-radius:10px; width:100%">
-                    <p style="font-size:20px">Tue</p>&nbsp; &nbsp;
-                </span>
-
-                <span style="display:flex; flex-direction:column; justify-content:space-between;">
-                    <h1>16°</h1>
-                    <img src="sunny-removebg-preview.png" style="width:50%">
-                </span>
-            </div>
-
-            <div style="background-color:rgb(66, 66, 66);  display:flex; flex-direction:column; width:60px; border-radius:10px;"
-                class="day">
-                <span
-                    style=" display:flex; justify-content:center;  align-items:center; flex-direction:row; justify-content:space-between; border-radius:10px; width:100%">
-                    <p style="font-size:20px">Wed</p>&nbsp; &nbsp;
-                </span>
-
-                <span style="display:flex; flex-direction:column; justify-content:space-between;">
-                    <h1>16°</h1>
-                    <img src="sunny-removebg-preview.png" style="width:50%">
-                </span>
-            </div>
-
-            <div style="background-color:rgb(66, 66, 66);  display:flex; flex-direction:column; width:60px; border-radius:10px;"
-                class="day">
-                <span
-                    style=" display:flex; justify-content:center;  align-items:center; flex-direction:row; justify-content:space-between; border-radius:10px; width:100%">
-                    <p style="font-size:20px">Thurs</p>&nbsp; &nbsp;
-                </span>
-
-                <span style="display:flex; flex-direction:column; justify-content:space-between;">
-                    <h1>16°</h1>
-                    <img src="sunny-removebg-preview.png" style="width:50%">
-                </span>
-            </div>
-
-            <div style="background-color:rgb(66, 66, 66);  display:flex; flex-direction:column; width:60px; border-radius:10px;"
-                class="day">
-                <span
-                    style=" display:flex; justify-content:center;  align-items:center; flex-direction:row; justify-content:space-between; border-radius:10px; width:100%">
-                    <p style="font-size:20px">Fri</p>&nbsp; &nbsp;
-                </span>
-
-                <span style="display:flex; flex-direction:column; justify-content:space-between;">
-                    <h1>16°</h1>
-                    <img src="sunny-removebg-preview.png" style="width:50%">
-                </span>
-            </div>
-
-            <div style="background-color:rgb(66, 66, 66);  display:flex; flex-direction:column; width:60px; border-radius:10px;"
-                class="day">
-                <span
-                    style=" display:flex; justify-content:center;  align-items:center; flex-direction:row; justify-content:space-between; border-radius:10px; width:100%">
-                    <p style="font-size:20px">Sat</p>&nbsp; &nbsp;
-                </span>
-
-                <span style="display:flex; flex-direction:column; justify-content:space-between;">
-                    <h1>16°</h1>
-                    <img src="sunny-removebg-preview.png" style="width:50%">
-                </span>
-            </div>
-
-            <div style="background-color:rgb(66, 66, 66);  display:flex; flex-direction:column; width:60px; border-radius:10px;"
-                class="day">
-                <span
-                    style=" display:flex; justify-content:center;  align-items:center; flex-direction:row; justify-content:space-between; border-radius:10px; width:100%">
-                    <p style="font-size:20px;">Sun</p>&nbsp; &nbsp;
-                </span>
-
-                <span style="display:flex; flex-direction:column; justify-content:space-between;">
-                    <h1>16°</h1>
-                    <img src="sunny-removebg-preview.png" style="width:50%">
-                </span>
-            </div>
-            </span>
-        </div>
-        <br>
-        <p style="color:white">Global map</p>
-        <div style="display:flex; flex-direction:row;">
-        <img style="border-radius:10px; width:75%" src="https://tse3.mm.bing.net/th/id/OIP.IhSBJYLwr3LPLO7V2VY39gHaEi?rs=1&pid=ImgDetMain&o=7&rm=3">
-        <div style="display:flex; flex-direction:column; justify-content:space-evenly; align-items:center;">
-            <div style="color:white; border-radius:10px; padding:25px; background-color:rgb(66, 66, 66); margin:25px;">
-            <span>
-                <h5 style="color:gray">US</h5>
-                <p>California</p>
-                <h5>Mostly Sunny</h5>
-            </span>
-            &nbsp;&nbsp;&nbsp;&nbsp;
-            <span>
-                <h1>29°</h1>
-            </span>
-            </div>
-            <div style="color:white; border-radius:10px; padding:25px; background-color:rgb(66, 66, 66); margin:25px;">
-            <span>
-                <h5 style="color:gray">US</h5>
-                <p>California</p>
-                <h5>Mostly Sunny</h5>
-            </span>
-            &nbsp;&nbsp;&nbsp;&nbsp;
-            <span>
-                <h1>29°</h1>
-            </span>
-            </div>
-            <div style="color:white; border-radius:10px; padding:25px; background-color:rgb(66, 66, 66); margin:25px;">
-            <span>
-                <h5 style="color:gray">US</h5>
-                <p>California</p>
-                <h5>Mostly Sunny</h5>
-            </span>
-            &nbsp;&nbsp;&nbsp;&nbsp;
-            <span>
-                <h1>29°</h1>
-            </span>
+            <div class="panel rain">
+                <div
+                    style="position: sticky;top: 0;display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
+                    <strong style="color: white;">Chance of rain (next hours)</strong>
+                    <small style="color:var(--muted)" id="rainUnits"></small>
+                </div>
+                <div class="bars" id="rainBars"></div>
             </div>
         </div>
+
+        <div class="two-col">
+            <div class="two-col_left">
+                <div class="two-col_left_header flex">
+                    <div class="flex">
+                        <div class="map">Global map</div>
+                    </div>
+                </div>
+                <div class="globe">
+                    <div id="pin" class="pin" style="top:50%; left:50%"></div>
+                </div>
+            </div>
+            <div class="right"></div>
         </div>
+
+
+    </div>
+    <div class="spinner" id="spinner">
+        <div class="loader"></div>
     </div>
     <script src="script.js"></script>
 </body>
